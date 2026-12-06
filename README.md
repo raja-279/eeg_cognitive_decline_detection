@@ -1,20 +1,29 @@
 # EEG-Based Cognitive Decline Detection Using Recurrence Plot Representation and Hierarchical Deep Learning (ResNet)
 
-This is my B.Tech (Computer Science and Engineering) final year major project.
+**B.Tech Final-Year Major Project**
+
+**Authors:**
+- Thivya Raja G
+- Jaiaksh M
+
+**Department:** Computer Science and Engineering  
+**Institution:** SRM Institute of Science and Technology, Chennai, India
 
 > **This is an academic research prototype. It is not a clinically validated diagnostic system.** It must not be used to diagnose Alzheimer's disease, frontotemporal dementia or any other condition.
 
 ## 1. Overview
+
 The project takes resting state EEG recordings, turns them into recurrence plot images, and classifies them with a modified ResNet18. The classification happens in two stages:
 
-```
+```text
 EEG (.set) → bandpass + notch filter → 2 s epochs → 3 channel recurrence plot (64×64)
    Stage 1: Healthy Control  vs  Cognitive Decline
       └─ if Decline → Stage 2: Alzheimer's Disease (AD)  vs  Frontotemporal Dementia (FTD)
 ```
 
 ## 2. Problem statement
-It can be hard to tell dementia types apart clinically. EEG is cheap and noninvasive, so I wanted to see whether deep learning on images made from EEG signals could do two things: separate healthy people from people with cognitive decline, and then tell Alzheimer's disease apart from frontotemporal dementia.
+
+It can be hard to tell dementia types apart clinically. EEG is cheap and noninvasive, so this project explores whether deep learning on images generated from EEG signals can perform two classification tasks: distinguishing healthy individuals from those with cognitive decline, and differentiating Alzheimer's disease from frontotemporal dementia.
 
 ## 3. Research objectives
 1. Convert multichannel EEG epochs into images that a CNN can work with.
