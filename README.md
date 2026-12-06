@@ -1,6 +1,6 @@
 # EEG-Based Cognitive Decline Detection Using Recurrence Plot Representation and Hierarchical Deep Learning (ResNet)
 
-**B.Tech Final-Year Major Project**
+**B.Tech Final Year Thesis**
 
 **Authors:**
 - Thivya Raja G
